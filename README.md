@@ -67,4 +67,4 @@ cd projectsCampus/apt-maintenance
 ## 👤 Developer
 
 **Hadi Susanto** — [linkedin.com/in/hadisusanto191](https://linkedin.com/in/hadisusanto191)  
-Universitas Universal, Batam — Teknik Informatika
+Universitas Universal, Batam — Teknik Perangkat Lunak
